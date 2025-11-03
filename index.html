@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 & CSS3 Showcase</title>
+  <base href="https://example.com/">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header, footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1em;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 0;
+    }
+    nav li {
+      margin: 0 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    .highlight {
+      background-color: yellow;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: left;
+    }
+    figure {
+      margin: 0;
+    }
+    figcaption {
+      font-size: small;
+      text-align: center;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    button:hover {
+      background-color: #555;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to HTML5 & CSS3 Showcase</h1>
+    <nav>
+      <ul>
+        <li><a href="#text">Text</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#table">Table</a></li>
+        <li><a href="#form">Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="text">
+      <h2>Text Formatting</h2>
+      <p>This is a <strong>strong</strong>, <em>emphasized</em>, <u>underlined</u> paragraph with <mark class="highlight">highlighted</mark> text.</p>
+      <p><small>Smaller text</small>, <sub>subscript</sub>, and <sup>superscript</sup> examples.</p>
+      <blockquote cite="https://example.com">This is a blockquote with a source.</blockquote>
+      
+      <pre><code>let x = 10;</code></pre>
+      <hr>
+    </section>
+
+    <section id="media">
+      <h2>Images and Media</h2>
+      <figure>
+        <img src="https://via.placeholder.com/300" alt="Placeholder Image">
+        <figcaption>Sample Image</figcaption>
+      </figure>
+      <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+      <video width="320" height="240" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+    </section>
+
+    <section id="table">
+      <h2>Table Example</h2>
+      <table>
+        <caption>Sample Table</caption>
+        <thead>
+          <tr><th>Name</th><th>Age</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Alice</td><td>30</td></tr>
+          <tr><td>Bob</td><td>25</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="2">End of Data</td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="form">
+      <h2>Form Elements</h2>
+      <form>
+        <fieldset>
+          <legend>Contact Us</legend>
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+          </div>
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="color">Favorite Color:</label>
+            <select id="color" name="color">
+              <option value="red">Red</option>
+              <option value="blue">Blue</option>
+            </select>
+          </div>
+          <button type="submit">Send</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <section>
+      <details>
+        <summary>Click to reveal more info</summary>
+        <p>This is hidden content revealed on click.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <address>Contact us at info@example.com</address>
+    <p>&copy; 2025 HTML5 Showcase</p>
+  </footer>
+
+  <script>
+    console.log("Welcome to the HTML5 & CSS3 Showcase!");
+  </script>
+  <noscript>Your browser does not support JavaScript.</noscript>
+</body>
+</html>
+make co
